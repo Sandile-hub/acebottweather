@@ -1,0 +1,36 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg, #1f4037, #99f2c8);
+color: #fff;
+}
+
+
+header {
+text-align: center;
+padding: 20px;
+background: rgba(0,0,0,0.3);
+}
+
+
+.dashboard {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+gap: 20px;
+padding: 20px;
+}
+
+
+.card {
+background: rgba(0,0,0,0.35);
+padding: 20px;
+border-radius: 15px;
+text-align: center;
+}
+
+
+.card span {
+display: block;
+font-size: 40px;
+font-weight: bold;
+}
